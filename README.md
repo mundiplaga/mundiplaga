@@ -1,12 +1,15 @@
 ### Hi, welcome to my projects
 
+## Portfolio
+Here are any projects that demonstrate my Infrastructure and Provisioning skills:
+
+- [MiniFlux](https://github.com/mundiplaga/miniflux)
+
 ## VRChat
 I've created a number of VRChat avatars by extracting meshes from GTA 5 and Everquest game files.
 - Here's an [introductory tutorial](https://www.youtube.com/watch?v=U-TJACOPOtw) on ripping and rigging GTA5 meshes.
-<img src="images/vrchatavatars.PNG" width="400px">
 
-
-Recently I've began publishing zones from Everquest into VRChat using [LanternEQ Tools](https://www.lanterneq.com).
+I've published a few zones from Everquest into VRChat using [LanternEQ Tools](https://www.lanterneq.com).
 
 ### [VRChat Documentation](https://github.com/mundiplaga/vrchat/wiki)
 
@@ -22,7 +25,9 @@ Recently I've began publishing zones from Everquest into VRChat using [LanternEQ
 ## Discord Projects
 
 - [StableDiffusion Discord Chat Integration](https://github.com/mundiplaga/jester-bot)
-- [Evobot Automated Discord Music Bot GCP](https://github.com/mundiplaga/evobot-gcp)
+  - Generate images using text description from your discord server
+- [Evobot](https://github.com/mundiplaga/evobot-gcp)
+  - Deploy your own Discord bot in GCP that will join your voice channel and play music on command!
 
 ## Music
 I've played drums in a few bands over the years.
